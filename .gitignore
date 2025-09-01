@@ -1,0 +1,21 @@
+# created by virtualenv automatically
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+lib/
+Lib/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+
+# Environment variables
+.env
